@@ -1,0 +1,89 @@
+# depslib dependency file v1.0
+1759709779 source:c:\users\malen\onedrive\documentos\sistemadeturnos\agenda.cpp
+
+1760294231 source:c:\users\malen\onedrive\documentos\sistemadeturnos\doctor.cpp
+	<iostream>
+	"Doctor.h"
+
+1759709639 source:c:\users\malen\onedrive\documentos\sistemadeturnos\especialidad.cpp
+
+1761014270 source:c:\users\malen\onedrive\documentos\sistemadeturnos\funciones.cpp
+	<iostream>
+	<cstring>
+	"funciones.h"
+	"Persona.h"
+	"Doctor.h"
+
+1759709653 source:c:\users\malen\onedrive\documentos\sistemadeturnos\historialclinico.cpp
+
+1760276162 source:c:\users\malen\onedrive\documentos\sistemadeturnos\paciente.cpp
+	"Paciente.h"
+	<iostream>
+
+1760292511 source:c:\users\malen\onedrive\documentos\sistemadeturnos\persona.cpp
+	<iostream>
+	"Persona.h"
+
+1759888796 source:c:\users\malen\onedrive\documentos\sistemadeturnos\turno.cpp
+	<iostream>
+	<fstream>
+	<cstring>
+
+1759886827 source:c:\users\malen\onedrive\documentos\sistemadeturnos\main.cpp
+	<iostream>
+	"funciones.h"
+
+1759888407 c:\users\malen\onedrive\documentos\sistemadeturnos\funciones.h
+
+1760280927 c:\users\malen\onedrive\documentos\sistemadeturnos\persona.h
+
+1760280927 c:\users\malen\onedrive\documentos\sistemadeturnos\paciente.h
+	"Persona.h"
+
+1760294039 c:\users\malen\onedrive\documentos\sistemadeturnos\doctor.h
+	"Persona.h"
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\agenda.cpp
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\doctor.cpp
+	<iostream>
+	"Doctor.h"
+
+1761088257 c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\doctor.h
+	"Persona.h"
+
+1761088257 c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\persona.h
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\especialidad.cpp
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\historialclinico.cpp
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\paciente.cpp
+	"Paciente.h"
+	<iostream>
+
+1761088257 c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\paciente.h
+	"Persona.h"
+
+1761088257 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\turno.cpp
+	<iostream>
+	<fstream>
+	<cstring>
+
+1761689111 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\funciones.cpp
+	<iostream>
+	<cstring>
+	"funciones.h"
+	"Persona.h"
+	"Doctor.h"
+
+1761088257 c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\funciones.h
+
+1761684477 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\main.cpp
+	<iostream>
+	"Funciones.h"
+
+1761689111 source:c:\users\tomyb\onedrive\escritorio\entrega prog2\sistemadeturnos\persona.cpp
+	<iostream>
+	"Persona.h"
+
